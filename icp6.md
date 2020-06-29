@@ -1,4 +1,4 @@
-Welcome to the WEB-ICP-6 wiki!
+
 
 #  WEB-ICP-6 
 
